@@ -1,2 +1,5 @@
-# my-notes
-Repository for my study notes
+# 我的笔记
+这里是 Olivia-wqx 的学习空间。
+记录学习过程、踩坑总结、资料整理。
+
+✨ 持续学习，慢慢沉淀
